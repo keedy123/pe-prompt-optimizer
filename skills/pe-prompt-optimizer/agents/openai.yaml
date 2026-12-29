@@ -1,0 +1,3 @@
+interface:
+  display_name: "PE 结构化提示词生成与优化"
+  short_description: "说出需求即可生成提示词，关键信息不足时先提问，最终只返回提示词正文"
